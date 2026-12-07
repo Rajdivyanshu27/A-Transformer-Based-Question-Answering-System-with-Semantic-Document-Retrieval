@@ -1,0 +1,13 @@
+[server]
+address = "localhost"
+fileWatcherType = "none"
+
+[browser]
+gatherUsageStats = false
+
+[theme]
+base = "light"
+primaryColor = "#5b5ce6"
+backgroundColor = "#eef0f8"
+secondaryBackgroundColor = "#ffffff"
+textColor = "#1e2238"
