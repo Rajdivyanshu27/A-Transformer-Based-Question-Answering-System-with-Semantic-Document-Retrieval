@@ -98,11 +98,3 @@ python -m src.cli train --max-train-samples 200 --max-steps 25
 ```powershell
 python -m pytest
 ```
-
----
-
-## Team
-
-- **Divyanshu Raj** (`S24CSEU0800`) — Group Leader
-- **Dishubh Singh** (`S24CSEU0808`) — Group Member
-- **Ramanjaneya Reddy** (`S24CSEU0787`) — Group Member
